@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meeting time finder</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Space+Grotesk:wght@600;700&family=JetBrains+Mono&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Meeting time finder</h1>
+  <p class="lead">Pick a time, tick the cities, and see who would be up at that hour.</p>
+  <div class="row">
+    <div style="flex:1 1 9rem"><label for="date">Date</label><input id="date" type="date"></div>
+    <div style="flex:1 1 7rem"><label for="time">Time</label><input id="time" type="time" value="14:00"></div>
+  </div>
+  <label for="zone">Time entered in</label>
+  <select id="zone"></select>
+  <fieldset>
+    <legend>Cities</legend>
+    <div class="row" id="cities"></div>
+  </fieldset>
+  <p id="status" class="status" role="status"></p>
+  <ul id="out" aria-live="polite"></ul>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
